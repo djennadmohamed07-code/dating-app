@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf8f1">
+  <title>Register — Kindred</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="account.css">
+</head>
+<body class="account-page">
+  <header class="account-header">
+    <a class="account-brand" href="index.html" aria-label="Kindred home">
+      <img src="assets/mark.svg" alt=""><span>kindred.</span>
+    </a>
+    <a class="account-back" href="index.html">Explore the demo <span aria-hidden="true">→</span></a>
+  </header>
+  <main class="account-main">
+    <div class="account-layout">
+      <section class="account-form-panel" aria-labelledby="account-title">
+        <nav class="account-tabs" aria-label="Account pages">
+          <a href="login.html">Log in</a>
+          <a class="selected" href="register.html" aria-current="page">Register</a>
+        </nav>
+        <p class="eyebrow">Kindred dating club</p>
+        <h1 id="account-title">Join Kindred.</h1>
+        <p class="account-intro">Make space for a new connection.</p>
+        <form class="account-fields" id="account-form">
+          <label class="field" for="display-name">Display name
+            <input id="display-name" name="name" type="text" placeholder="Your name" autocomplete="name" required>
+          </label>
+          <label class="field" for="email">Email address
+            <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+          </label>
+          <label class="field" for="password">Password
+            <input id="password" name="password" type="password" placeholder="At least 8 characters" minlength="8" autocomplete="new-password" required>
+          </label>
+          <button class="account-submit" type="submit" data-preview="register">Create account <span aria-hidden="true">→</span></button>
+          <p class="preview-result" role="status" aria-live="polite"></p>
+        </form>
+        <p class="account-switch">Already a member? <a href="login.html">Log in</a></p>
+        <p class="preview-note">Account authentication is provided by Supabase.</p>
+      </section>
+      <aside class="account-art" aria-label="Kindred illustration">
+        <div class="account-art-copy">
+          <p class="eyebrow">The dating club</p>
+          <h2>Meet your kind of people.</h2>
+        </div>
+      </aside>
+    </div>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+  <script src="account.js"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+.account-page { min-height: 100vh; }
+.account-header { max-width: 1320px; margin: 0 auto; padding: 25px clamp(18px, 4vw, 55px); display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+.account-brand { display: inline-flex; align-items: center; gap: 9px; color: var(--ink); text-decoration: none; font: bold 32px/1 var(--serif); letter-spacing: -2px; }
+.account-brand img { width: 41px; height: 41px; }
+.account-back { color: #5c5f53; font-size: 13px; font-weight: 650; text-decoration: none; }
+.account-back span { margin-left: 4px; }
+.account-main { display: grid; place-items: center; min-height: calc(100vh - 92px); padding: 16px clamp(16px, 4vw, 55px) 45px; }
+.account-layout { width: min(100%, 1040px); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr); overflow: hidden; border: 1px solid var(--line); border-radius: 27px; background: var(--paper); box-shadow: 0 18px 45px #49372216; }
+.account-form-panel { padding: clamp(25px, 4.5vw, 62px); display: flex; flex-direction: column; justify-content: center; }
+.account-tabs { display: inline-flex; align-self: flex-start; gap: 3px; padding: 4px; border-radius: 24px; background: #ede9dc; margin-bottom: 30px; }
+.account-tabs a { color: #686a5c; text-decoration: none; border-radius: 20px; padding: 8px 16px; font-size: 13px; font-weight: 650; }
+.account-tabs a.selected { color: var(--accent-dark); background: var(--paper); box-shadow: 0 1px 4px #352b1d18; }
+.account-form-panel h1 { font-size: clamp(39px, 4.5vw, 60px); line-height: 1.04; letter-spacing: -2.8px; }
+.account-intro { color: var(--muted); font-size: 16px; line-height: 1.5; margin: 9px 0 20px; }
+.account-fields .field { margin: 13px 0; color: #505246; }
+.account-fields input { width: 100%; min-height: 45px; background: #fffef9; }
+.account-submit { display: flex; align-items: center; justify-content: center; gap: 9px; width: 100%; margin-top: 20px; min-height: 47px; padding: 10px 16px; border-radius: 25px; background: var(--accent); color: #fffaf1; font-weight: 700; }
+.account-submit:hover { background: var(--accent-dark); }
+.account-switch { margin-top: 17px; color: var(--muted); font-size: 14px; }
+.account-switch a { color: var(--accent-dark); font-weight: 700; text-decoration: none; }
+.account-switch a:hover, .account-back:hover { text-decoration: underline; }
+.preview-note { margin-top: 12px; color: var(--muted); font-size: 11px; line-height: 1.4; }
+.preview-result:not(:empty) { margin-top: 12px; padding: 10px 12px; color: #405139; background: var(--sage); border-radius: 10px; font-size: 13px; line-height: 1.4; }
+.account-art { position: relative; isolation: isolate; min-height: 530px; background: #d58a65 url("assets/maya.svg") 63% center / cover no-repeat; }
+.account-art::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(0deg, #281b19dc, #34221e22 36%, transparent 68%); }
+.account-art-copy { position: absolute; bottom: 28px; left: 28px; right: 25px; color: #fff8e9; }
+.account-art-copy .eyebrow { color: #f6d8b5; }
+.account-art-copy h2 { max-width: 360px; font-size: clamp(30px, 3.5vw, 49px); letter-spacing: -1.8px; line-height: 1.08; }
+.sidebar-account-links { display: flex; gap: 12px; margin: 0 5px 12px; }
+.sidebar-account-links a, .settings-account-links a { color: var(--accent-dark); text-decoration: none; font-weight: 650; font-size: 12px; }
+.sidebar-account-links a:hover, .settings-account-links a:hover { text-decoration: underline; }
+.sidebar-account-links, .settings-account-links { align-items: center; flex-wrap: wrap; }
+.session-name { color: var(--muted); font-size: 12px; }
+.account-logout, .mobile-logout { border: 0; background: none; padding: 0; color: var(--accent-dark); font: 650 12px/1.2 var(--sans); cursor: pointer; }
+.account-logout:hover, .mobile-logout:hover { text-decoration: underline; }
+.mobile-brand .mobile-login { margin-left: auto; font: 650 13px/1.4 var(--sans); letter-spacing: 0; color: var(--accent-dark); text-decoration: none; }
+.settings-account-links { display: flex; gap: 16px; margin-top: 14px; }
+@media (max-width: 700px) {
+  .account-layout { grid-template-columns: 1fr; max-width: 470px; }
+  .account-form-panel { padding: 25px; }
+  .account-art { min-height: 200px; background-position: 63% 35%; order: -1; }
+  .account-art-copy { left: 17px; bottom: 15px; }
+  .account-art-copy h2 { font-size: 28px; }
+  .account-tabs { margin-bottom: 21px; }
+  .account-main { display: block; min-height: 0; }
+  .account-layout { margin: 0 auto; }
+  .account-header { padding: 16px; }
+  .account-brand { font-size: 26px; }
+  .account-brand img { width: 34px; height: 34px; }
+}
